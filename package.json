@@ -1,0 +1,24 @@
+{
+  "name": "mern-video-streaming-platform",
+  "version": "1.0.0",
+  "description": "Full-stack video streaming platform using MERN stack",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed:videos": "cd backend && node scripts/seedVideos.js"
+  },
+  "keywords": [
+    "mern",
+    "video",
+    "streaming",
+    "react",
+    "node",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
